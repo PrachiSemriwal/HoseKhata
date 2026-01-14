@@ -1,0 +1,26 @@
+@baseUrl = http://localhost:5000/api/user
+
+###
+
+GET {{baseUrl}}/
+
+###
+
+POST {{baseUrl}}/create
+Content-Type: application/json
+
+{
+    "fullname": "Prachi Semriwal",
+    "email": "prachisemriwal@gmail.com",
+    "password": "p123"
+}
+
+###
+
+POST {{baseUrl}}/login
+Content-Type: application/json
+
+{
+    "email": "prachisemriwal@gmail.com",
+    "password": "p123"
+}
